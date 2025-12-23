@@ -1,0 +1,12 @@
+#grid { display:inline-block; }
+.row { display:flex; }
+.cell {
+  width:25px;
+  height:25px;
+  border:1px solid #ccc;
+  cursor:pointer;
+}
+.source { background-color:green; }
+.destination { background-color:red; }
+.path { background-color:yellow; }
+.obstacle { background-color:black; }
